@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# React Attendance Calculator  attendance-calculator
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Here-blue.svg)](https://attendance-calculator-react-app.vercel.app)
 
-## Available Scripts
+A sleek, modern attendance calculator built with React.js. This tool helps students quickly determine their attendance status for both theory and lab classes, ensuring they stay above the required percentage. The interface is designed with a dark, neon theme for a great user experience.
 
-In the project directory, you can run:
+<img width="1919" height="868" alt="image" src="https://github.com/user-attachments/assets/7d3b9d1a-61fe-41a9-b48c-9c262c215c81" />
 
-### `npm start`
+## ## Features ✨
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* **Dual Calculators**: Easily switch between calculators for **Theory** classes and **Lab** sessions.
+* **Instant Percentage**: Calculates your current attendance percentage on the fly.
+* **Skippable Classes**: If your attendance is 75% or higher, it tells you exactly how many classes you can afford to skip.
+* **Required Classes**: If your attendance is below 75%, it calculates the number of consecutive classes you must attend to meet the requirement.
+* **Responsive Design**: A clean, mobile-first design that works on all screen sizes.
+* **Dynamic Results**: The result box appears with color-coded feedback (green for safe, orange for warning).
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ## Tech Stack 💻
 
-### `npm test`
+* **Frontend**: [React.js](https://reactjs.org/)
+* **Styling**: CSS3 with Flexbox, CSS Variables, and Media Queries
+* **Deployment**: GitHub Pages (or any static site host)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ## Live Demo 🚀
 
-### `npm run build`
+You can view the live version of the application here:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**[Live Demo](https://attendance-calculator-react-app.vercel.app)**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ## Getting Started
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+To get a local copy up and running, follow these simple steps.
 
-### `npm run eject`
+### ### Prerequisites
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Make sure you have Node.js and npm installed on your machine.
+* [Node.js](https://nodejs.org/) (which includes npm)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### ### Installation
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1.  **Clone the repository:**
+    ```sh
+    git clone https://github.com/saivarshith123/Attendance-Calculator-React-App.git
+    ```
+2.  **Navigate to the project directory:**
+    ```sh
+    cd Attendance-Calculator-React-App
+    ```
+3.  **Install NPM packages:**
+    ```sh
+    npm install
+    ```
+4.  **Run the application:**
+    ```sh
+    npm start
+    ```
+    This will run the app in development mode. Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## ## How to Use
 
-## Learn More
+1.  Select either the **Theory Calculator** or **Lab Calculator** tab.
+2.  Enter the **Total Classes Conducted** in the first input field.
+3.  Enter the **Classes You Attended** in the second input field.
+4.  Click the **Calculate** button.
+5.  The result will appear below, telling you your attendance percentage and what you need to do next.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## ## Deployment
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+This project can be easily deployed using **GitHub Pages**.
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1.  Build the project for production:
+    ```sh
+    npm run build
+    ```
+2.  Follow the instructions from the [Create React App documentation](https://create-react-app.dev/docs/deployment/#github-pages) to deploy the `build` folder.
