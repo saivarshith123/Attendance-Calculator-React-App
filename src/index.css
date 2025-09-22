@@ -1,0 +1,242 @@
+/* === Dark Neon Theme (Final Version) === */
+
+:root {
+    --primary-color: #00f2ea;
+    --secondary-color: #ff007f;
+    --background-color: #1a1a2e;
+    --card-background: rgba(22, 22, 43, 0.75); /* Made slightly more opaque */
+    --text-color: #e0e0e0;
+    --border-color: rgba(255, 255, 255, 0.1);
+    --shadow-color: rgba(0, 0, 0, 0.3);
+    --success-color: #4caf50;
+    --warning-color: #ff9800;
+    --error-color: #f44336;
+    --container-width: 500px; /* Governs the width of nav and calculator */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: var(--background-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* This centers the content vertically */
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: linear-gradient(-45deg, #1a1a2e, #16213e, #0f3460, #533483);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* === Navigation === */
+nav {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: var(--container-width);
+    display: flex;
+    justify-content: center;
+    background: var(--card-background);
+    padding: 10px;
+    border-radius: 50px;
+    border: 1px solid var(--border-color);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.nav-link {
+    color: var(--text-color);
+    background: none;
+    text-decoration: none;
+    margin: 0 5px;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 30px;
+    border-bottom: none;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.nav-link.active {
+    color: #fff;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+}
+
+/* === Calculator Card === */
+.calculator-container {
+    width: 90%;
+    max-width: var(--container-width);
+    background: var(--card-background);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 32px 0 var(--shadow-color);
+    transition: all 0.3s ease-in-out;
+    margin-top: 100px;
+}
+
+.calculator-container:hover {
+    box-shadow: 0 0 40px var(--primary-color), 0 0 80px var(--secondary-color);
+    transform: translateY(-5px);
+}
+
+.calculator h2 {
+    font-size: 2.2em;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+    background: -webkit-linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.calculator p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--text-color);
+    opacity: 0.8;
+}
+
+/* === Form Elements === */
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.input-field {
+    width: 100%;
+    padding: 14px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    color: #fff;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 10px var(--primary-color);
+}
+
+.calc-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 1.2em;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    background-size: 200% 100%;
+    transition: background-position 0.5s ease;
+}
+
+.calc-button:hover {
+    background-position: 100% 0;
+}
+
+/* === Result Message === */
+.result-container {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: 600;
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+.result-container.success {
+    background: rgba(76, 175, 80, 0.2);
+    border: 1px solid var(--success-color);
+    color: var(--success-color);
+}
+
+.result-container.warning {
+    background: rgba(255, 152, 0, 0.2);
+    border: 1px solid var(--warning-color);
+    color: var(--warning-color);
+}
+
+.result-container.error {
+    background: rgba(244, 67, 54, 0.2);
+    border: 1px solid var(--error-color);
+    color: var(--error-color);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === Responsive Adjustments for Shorter Screens === */
+@media screen and (max-height: 750px) {
+    .calculator-container {
+        padding: 25px;
+        margin-top: 90px;
+    }
+
+    .calculator h2 {
+        font-size: 1.8em;
+        margin-bottom: 5px;
+    }
+
+    .calculator p {
+        margin-bottom: 20px;
+    }
+
+    .input-group {
+        margin-bottom: 15px;
+    }
+    
+    .input-field {
+        padding: 12px;
+    }
+
+    .result-container {
+        margin-top: 20px;
+        padding: 15px;
+        font-size: 1em;
+    }
+}
